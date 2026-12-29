@@ -305,8 +305,3 @@ Mechanics - Artificial Intelligence & Machine Learning - Software
 Development
 
 ------------------------------------------------------------------------
-
-# 📄 License
-
-Add a license file if you intend to distribute this project under an
-open-source license.
